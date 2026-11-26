@@ -121,10 +121,6 @@ const underReviewPapers = [
     authors: [
       { name: 'Peican Lin', me: true },
       { name: 'Gan Sun' },
-      { name: 'Chenxi Liu' },
-      { name: 'Fazeng Li' },
-      { name: 'Weihong Ren' },
-      { name: 'Yang Cong' },
     ],
     arxiv: '2511.06182',
     arxivUrl: 'https://arxiv.org/abs/2511.06182',
