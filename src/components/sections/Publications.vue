@@ -171,9 +171,9 @@ const extendedAbstracts = [
     authors: [
       { name: 'Peican Lin', me: true },
       { name: 'Gan Sun' },
-      { name: 'Fazeng Li' },
-      { name: 'Weihong Ren' },
-      { name: 'Yang Cong' },
+      { name: 'Chenxi Liu' },
+      { name: 'Suyan Dai' },
+      { name: 'Changjun Gu' },
     ],
     venue: 'ICAIS-ISAS 2025',
     conference: '2025 Joint International Conference on Automation-Intelligence-Safety & International Symposium on Autonomous Systems',
